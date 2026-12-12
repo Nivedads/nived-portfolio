@@ -126,7 +126,7 @@ toggle.onclick=()=>{const hidden=bar.classList.toggle('fold');toggle.setAttribut
 const work=document.querySelector('#work'),rows=[...work.querySelectorAll('article')],heading=work.querySelector('h2')
 if(rows.length<2)return
 work.insertAdjacentHTML('beforeend','<div class="workHead"><div class="workControls"><span class="workCount"></span><button aria-label="Previous project">↑</button><button></button><button aria-label="Next project">↓</button></div></div><div class="workWindow"><div class="workTrack"></div></div>')
-const find=s=>work.querySelector(s),frame=find('.workWindow'),track=find('.workTrack'),[prev,toggle,next]=work.querySelectorAll('button')
+const find=s=>work.querySelector(s),frame=find('.workWindow'),track=find('.workTrack'),[prev,toggle,next]=work.querySelectorAll('.workControls button')
 find('.workHead').prepend(heading)
 track.append(...rows)
 const reduced=matchMedia('(prefers-reduced-motion: reduce)'),small=matchMedia('(max-width:760px)')
